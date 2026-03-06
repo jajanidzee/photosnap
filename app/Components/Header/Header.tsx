@@ -1,0 +1,29 @@
+import React from "react";
+import Image from "next/image";
+import TriangeImg from "../../../public/triangle.png";
+import PhotoSnapImg from "../../../public/PHOTOSNAP.png";
+import Link from "next/link";
+const Header = () => {
+  return (
+    <div className="bg-[#FFFFFF] py-[16px] px-[165px] flex justify-between">
+      <div className="flex items-center gap-[8px]">
+        <Image src={TriangeImg} alt="TriangeImg"></Image>
+        <Link href="/">
+          <Image src={PhotoSnapImg} alt="PhotoSnapImg"></Image>
+        </Link>
+      </div>
+      <ul className="font-[DM_sans] text-[12px] text-[#000000] font-bold gap-[37px] flex items-center">
+        <li>
+          <Link href="/About"></Link>STORIES
+        </li>
+        <li>FEATURES</li>
+        <li>PRICING</li>
+      </ul>
+      <button className="w-[158px] h-[40px] bg-[#000000] text-[#FFFFFF] py-[12px] px-[24px] font-[DM_sans] text-[12px] font-bold">
+        GET AN INVITE
+      </button>
+    </div>
+  );
+};
+
+export default Header;
