@@ -1,13 +1,13 @@
 import React from "react";
 import Image, { StaticImageData } from "next/image";
 import { FaArrowRightLong } from "react-icons/fa6";
-type props = {
+type Props = {
   image: StaticImageData;
   htext: string;
   ptext: string;
   read: string;
 };
-const HomeReadDivs = ({ image, htext, ptext, read }: props) => {
+const HomeReadDivs = ({ image, htext, ptext, read }: Props) => {
   return (
     <div className=" relative flex ">
       <Image

@@ -4,6 +4,7 @@ import HomeCreate from "../Components/HomeComponents/HomeCreate/HomeCreate";
 import HomeStories from "../Components/HomeComponents/HomeStories/HomeStories";
 import HomeDesign from "../Components/HomeComponents/HomeDesign/HomeDesign";
 import HomeRead from "../Components/HomeComponents/HomeRead/HomeRead";
+import HomeEmbed from "../Components/HomeComponents/HomeEmbed/HomeEmbed";
 
 const Homee = () => {
   return (
@@ -13,6 +14,7 @@ const Homee = () => {
       <HomeStories />
       <HomeDesign />
       <HomeRead />
+      <HomeEmbed />
     </div>
   );
 };
