@@ -1,0 +1,57 @@
+import React from "react";
+import Image from "next/image";
+import TriangeImg from "../../../public/triangle.png";
+import PhotoSnapWhiteImg from "../../../public/PHOTOSNAPWHITE.png";
+import HomeSiteDivs from "../HomeComponents/HomeSiteDivs/HomeSiteDivs";
+import FacebookImage from "../../../public/Facebook.png";
+import YoutubeImage from "../../../public/Youtube.png";
+import twitterImage from "../../../public/Twitter.png";
+import PinterestImage from "../../../public/Pinterest.png";
+import InstagramImage from "../../../public/Instagram.png";
+import { FaArrowRightLong } from "react-icons/fa6";
+const Footer = () => {
+  return (
+    <div className="bg-[#000000] py-[64px] pr-[165px] pl-[171px] flex items-start justify-between">
+      <div className="flex items-center gap-[125px]">
+        <div>
+          <div className="flex items-center gap-[8px]">
+            <Image src={TriangeImg} alt="TriangeImg"></Image>{" "}
+            <Image
+              src={PhotoSnapWhiteImg}
+              alt="PhotoSnapWhiteImg"
+              className="text-white"
+            ></Image>
+          </div>
+          <div className="flex items-center gap-[13.33px] mt-[86.87px]">
+            {" "}
+            <HomeSiteDivs links={FacebookImage} />
+            <HomeSiteDivs links={YoutubeImage} />
+            <HomeSiteDivs links={twitterImage} />
+            <HomeSiteDivs links={PinterestImage} />{" "}
+            <HomeSiteDivs links={InstagramImage} />
+          </div>
+        </div>
+        <ul className="flex flex-col gap-[19px] font-[DM_sans] text-[12px] text-[#FFFFFF] font-bold">
+          <li>HOME</li>
+          <li>STORIES</li>
+          <li>FEATURES</li>
+          <li>PRICING</li>
+        </ul>
+      </div>
+      <div>
+        <div className="flex items-center gap-[16px] justify-end">
+          {" "}
+          <p className="font-[DM_sans] text-[12px] text-[#ffffff] font-bold">
+            GET AN INVITE
+          </p>
+          <FaArrowRightLong className="text-[#FFFFFF]" />
+        </div>
+        <p className="font-[DM_sans] text-[15px] text-[#979797] font-normal mt-[120px]">
+          Copyright 2019. All Rights Reserved
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default Footer;

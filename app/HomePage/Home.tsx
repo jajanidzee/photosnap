@@ -5,6 +5,7 @@ import HomeStories from "../Components/HomeComponents/HomeStories/HomeStories";
 import HomeDesign from "../Components/HomeComponents/HomeDesign/HomeDesign";
 import HomeRead from "../Components/HomeComponents/HomeRead/HomeRead";
 import HomeEmbed from "../Components/HomeComponents/HomeEmbed/HomeEmbed";
+import Footer from "../Components/Footer/Footer";
 
 const Homee = () => {
   return (
@@ -15,6 +16,7 @@ const Homee = () => {
       <HomeDesign />
       <HomeRead />
       <HomeEmbed />
+      <Footer />
     </div>
   );
 };
