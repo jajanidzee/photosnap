@@ -14,7 +14,7 @@ const Header = () => {
       </div>
       <ul className="font-[DM_sans] text-[12px] text-[#000000] font-bold gap-[37px] flex items-center">
         <li>
-          <Link href="/About"></Link>STORIES
+          <Link href="/about">STORIES</Link>
         </li>
         <li>FEATURES</li>
         <li>PRICING</li>

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Homee from "./HomePage/Home";
+import Homee from "./home/Home";
 
 export default function Home() {
   return (
