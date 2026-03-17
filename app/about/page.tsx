@@ -1,11 +1,12 @@
-import React from "react";
 import Header from "../Components/Header/Header";
 import AboutApalachia from "../Components/AboutComponents/AboutApalachia/AboutApalachia";
+import AboutWorld from "../Components/AboutComponents/AboutWorld/AboutWorld";
 const AboutRouting = () => {
   return (
     <div>
       <Header />
       <AboutApalachia />
+      <AboutWorld />
     </div>
   );
 };

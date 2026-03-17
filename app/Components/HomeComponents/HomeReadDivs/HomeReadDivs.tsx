@@ -6,16 +6,31 @@ type Props = {
   htext: string;
   ptext: string;
   read: string;
+  date: string;
+  imageclassname: any;
+  divclassname: any;
 };
-const HomeReadDivs = ({ image, htext, ptext, read }: Props) => {
+const HomeReadDivs = ({
+  image,
+  htext,
+  ptext,
+  read,
+  date,
+  imageclassname,
+  divclassname,
+}: Props) => {
   return (
-    <div className=" relative flex ">
+    <div className=" relative flex  ">
       <Image
         src={image}
         alt="image"
-        className="w-[360px] h-[500px] bg-red-300"
+        className={` ${imageclassname}w-[360px] h-[500px] object-cover 
+         `}
       ></Image>
-      <div className="absolute top-[361px] left-[40px]">
+      <div className={`${divclassname}absolute top-[361px] left-[40px]`}>
+        <p className="mb-[4px] font-[DM_sans] font-normal text-[#FFFFFF] text-[13px] ">
+          {date}
+        </p>
         <h2 className="font-[DM_sans] font-bold text-[#FFFFFF] text-[18px] mb-[4px]">
           {htext}
         </h2>
