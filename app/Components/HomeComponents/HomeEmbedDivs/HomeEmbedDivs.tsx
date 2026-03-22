@@ -9,9 +9,9 @@ type Repo = {
 };
 const HomeEmbedDivs = ({ image, htext, ptext, hclassName }: Repo) => {
   return (
-    <div className="flex">
+    <div className="">
       <div className="w-[320px] text-center">
-        <div className="flex justify-center">
+        <div className="flex justify-center w-[350px]">
           <Image src={image} alt="Image" className=""></Image>
         </div>
         <h1

@@ -16,7 +16,9 @@ const Header = () => {
         <li>
           <Link href="/about">STORIES</Link>
         </li>
-        <li>FEATURES</li>
+        <li>
+          <Link href="/contact">FEATURES</Link>
+        </li>
         <li>PRICING</li>
       </ul>
       <button className="w-[158px] h-[40px] bg-[#000000] text-[#FFFFFF] py-[12px] px-[24px] font-[DM_sans] text-[12px] font-bold">
