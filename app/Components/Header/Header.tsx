@@ -19,7 +19,9 @@ const Header = () => {
         <li>
           <Link href="/contact">FEATURES</Link>
         </li>
-        <li>PRICING</li>
+        <li>
+          <Link href="/pricing">PRICING</Link>
+        </li>
       </ul>
       <button className="w-[158px] h-[40px] bg-[#000000] text-[#FFFFFF] py-[12px] px-[24px] font-[DM_sans] text-[12px] font-bold">
         GET AN INVITE
