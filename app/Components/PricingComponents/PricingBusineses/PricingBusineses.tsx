@@ -1,5 +1,6 @@
+"use client";
 import React from "react";
-
+import { motion } from "motion/react";
 import { FaArrowRightLong } from "react-icons/fa6";
 const PricingBusineses = () => {
   return (
@@ -28,9 +29,14 @@ const PricingBusineses = () => {
           <p className="font-[DM_sans] text-[12px] text-[#979797] font-normal">
             per month
           </p>
-          <button className="w-[270px] px-[41px] py-[12px] bg-[#000000] ont-[DM_sans] text-[15px] text-[#FFFFFF] font-bold mt-[40px]">
+          <motion.button
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="w-[270px] px-[41px] py-[12px] bg-[#000000] ont-[DM_sans] text-[15px] text-[#FFFFFF] font-bold mt-[40px] cursor-pointer"
+          >
             PICK PLAN
-          </button>
+          </motion.button>
         </div>
         <div className="w-[350px] px-[40px] pb-[71px] text-center bg-[#000000] relative">
           {" "}
@@ -48,9 +54,14 @@ const PricingBusineses = () => {
           <p className="font-[DM_sans] text-[12px] text-[#979797] font-normal">
             per month
           </p>
-          <button className="w-[270px] px-[41px] py-[12px] bg-[#ffffff] ont-[DM_sans] text-[15px] text-[#000000] font-bold mt-[40px]">
+          <motion.button
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="w-[270px] px-[41px] py-[12px] bg-[#ffffff] ont-[DM_sans] text-[15px] text-[#000000] font-bold mt-[40px] cursor-pointer"
+          >
             PICK PLAN
-          </button>
+          </motion.button>
         </div>
         <div className="w-[350px] bg-[#F5F5F5] px-[40px] py-[56px] text-center mt-[32px]">
           <h1 className="font-[DM_sans] text-[24px] text-[#000000] font-bold">
@@ -66,9 +77,14 @@ const PricingBusineses = () => {
           <p className="font-[DM_sans] text-[12px] text-[#979797] font-normal">
             per month
           </p>
-          <button className="w-[270px] px-[41px] py-[12px] bg-[#000000] ont-[DM_sans] text-[15px] text-[#ffffff] font-bold mt-[40px]">
+          <motion.button
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="w-[270px] px-[41px] py-[12px] bg-[#000000] ont-[DM_sans] text-[15px] text-[#ffffff] font-bold mt-[40px] cursor-pointer"
+          >
             PICK PLAN
-          </button>
+          </motion.button>
         </div>
       </div>
     </div>

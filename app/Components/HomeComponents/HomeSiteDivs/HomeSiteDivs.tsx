@@ -7,7 +7,11 @@ type SiteProps = {
 const HomeSiteDivs = ({ links }: SiteProps) => {
   return (
     <div>
-      <Image src={links} alt="linksImage"></Image>
+      <Image
+        className="hover:w-[30px] cursor-pointer"
+        src={links}
+        alt="linksImage"
+      ></Image>
     </div>
   );
 };

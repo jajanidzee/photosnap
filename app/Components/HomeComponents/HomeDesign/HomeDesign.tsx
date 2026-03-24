@@ -1,7 +1,9 @@
+"use client";
 import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
 import BitmapCameraImg from "../../../../public/BitmapCamera.jpg";
 import Image from "next/image";
+import { motion } from "motion/react";
 const HomeDesign = () => {
   return (
     <div className="flex ">
@@ -15,12 +17,17 @@ const HomeDesign = () => {
             We make it easy to share photos, tell <br /> stories and connect
             with others.
           </p>
-          <div className="flex items-center mt-[48px] gap-[17px]">
+          <motion.div
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="flex items-center mt-[48px] gap-[17px] cursor-pointer"
+          >
             <p className="font-[DM_sans] text-[12px] text-[#000000] font-bold">
               VIEW THE STORIES
             </p>
             <FaArrowRightLong className="text-[#000000]" />
-          </div>
+          </motion.div>
         </div>
       </div>
       <Image src={BitmapCameraImg} alt="BitmapCameraImg" className=""></Image>

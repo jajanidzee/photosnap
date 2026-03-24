@@ -1,7 +1,9 @@
+"use client";
 import React from "react";
 import BitmapComputerImg from "../../../../public/BitmapComputer.jpg";
 import Image from "next/image";
 import { FaArrowRightLong } from "react-icons/fa6";
+import { motion } from "motion/react";
 const HomeStories = () => {
   return (
     <div className="flex ">
@@ -20,12 +22,17 @@ const HomeStories = () => {
             terrific. Easily add photos, text, embed maps and <br /> media from
             other networks. Then share your story with <br /> everyone.
           </p>
-          <div className="flex items-center mt-[48px] gap-[17px]">
-            <p className="font-[DM_sans] text-[12px] text-[#000000] font-bold">
+          <motion.div
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="flex items-center mt-[48px] gap-[17px]"
+          >
+            <p className="font-[DM_sans] text-[12px] text-[#000000] font-bold cursor-pointer">
               VIEW THE STORIES
             </p>
             <FaArrowRightLong className="text-[#000000]" />
-          </div>
+          </motion.div>
         </div>
       </div>
     </div>

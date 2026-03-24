@@ -1,7 +1,9 @@
+"use client";
 import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
 import BitmapImg from "../../../../public/Bitmap.png";
 import Image from "next/image";
+import { motion } from "motion/react";
 const HomeCreate = () => {
   return (
     <div className="flex ">
@@ -16,12 +18,17 @@ const HomeCreate = () => {
             We make it easy to share photos, tell <br /> stories and connect
             with others.
           </p>
-          <div className="flex items-center mt-[48px] gap-[17px]">
+          <motion.div
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+            onHoverStart={() => console.log("hover started!")}
+            className="flex items-center mt-[48px] gap-[17px] cursor-pointer "
+          >
             <p className="font-[DM_sans] text-[12px] text-[#ffffff] font-bold">
               GET AN INVITE
             </p>
             <FaArrowRightLong className="text-[#FFFFFF]" />
-          </div>
+          </motion.div>
         </div>
       </div>
       <Image src={BitmapImg} alt="BitmapImg" className=" "></Image>

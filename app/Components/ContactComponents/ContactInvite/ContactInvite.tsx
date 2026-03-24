@@ -1,5 +1,7 @@
+"use client";
 import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
+import { motion } from "motion/react";
 const ContactInvite = () => {
   return (
     <div className=" px-[165px] py-[68px] bg-[url('/Rock.png')] w-[1440px] h-[280px]">
@@ -9,12 +11,17 @@ const ContactInvite = () => {
           We’re in beta. <br />
           Get your invite <br /> today!
         </h2>
-        <div className="flex items-center gap-[16px]">
+        <motion.div
+          whileHover={{ scale: 1.1 }}
+          whileTap={{ scale: 0.95 }}
+          onHoverStart={() => console.log("hover started!")}
+          className="flex items-center gap-[16px] cursor-pointer"
+        >
           <p className="font-[DM_sans] text-[12px] text-[#ffffff] font-bold">
             GET AN INVITE
           </p>
           <FaArrowRightLong className="text-[#FFFFFF]" />
-        </div>
+        </motion.div>
       </div>
     </div>
   );

@@ -1,6 +1,8 @@
+"use client";
 import React from "react";
 import Image, { StaticImageData } from "next/image";
 import { FaArrowRightLong } from "react-icons/fa6";
+import { motion } from "motion/react";
 type Props = {
   image: StaticImageData;
   htext: string;
@@ -38,12 +40,17 @@ const HomeReadDivs = ({
           {ptext}
         </p>
         <hr className="h-[1px] w-[280px] text-[#979797] mt-[16px] mb-[20px]" />
-        <div className="flex items-center gap-[147px]">
+        <motion.div
+          whileHover={{ scale: 1.1 }}
+          whileTap={{ scale: 0.95 }}
+          onHoverStart={() => console.log("hover started!")}
+          className="flex items-center gap-[147px] cursor-pointer"
+        >
           <p className="font-[DM_sans] font-bold text-[#FFFFFF] text-[12px]">
             {read}
           </p>
           <FaArrowRightLong className="text-[#ffffff]" />
-        </div>
+        </motion.div>
       </div>
     </div>
   );
