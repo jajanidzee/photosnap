@@ -3,10 +3,11 @@ import Image from "next/image";
 import TriangeImg from "../../../public/triangle.png";
 import PhotoSnapImg from "../../../public/PHOTOSNAP.png";
 import Link from "next/link";
+import { motion } from "motion/react";
 const Header = () => {
   return (
-    <div className="bg-[#FFFFFF] py-[16px] px-[165px] flex justify-between">
-      <div className="flex items-center gap-[8px]">
+    <div className="bg-[#FFFFFF] py-4 px-10  flex justify-around">
+      <div className="flex items-center gap-2">
         <Image src={TriangeImg} alt="TriangeImg"></Image>
         <Link href="/">
           <Image src={PhotoSnapImg} alt="PhotoSnapImg"></Image>

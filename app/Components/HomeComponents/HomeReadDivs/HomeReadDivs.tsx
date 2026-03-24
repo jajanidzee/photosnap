@@ -24,7 +24,7 @@ const HomeReadDivs = ({
       <Image
         src={image}
         alt="image"
-        className={` ${imageclassname}w-[360px] h-[500px] object-cover 
+        className={` ${imageclassname} w-[360px] h-[500px] object-cover 
          `}
       ></Image>
       <div className={`${divclassname}absolute top-[361px] left-[40px]`}>
