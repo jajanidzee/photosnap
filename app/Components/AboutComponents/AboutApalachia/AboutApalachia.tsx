@@ -4,8 +4,12 @@ import { FaArrowRightLong } from "react-icons/fa6";
 const AboutApalachia = () => {
   return (
     <div className="relative">
-      <Image src={AppalachiaImg} alt="AppalachiaImg"></Image>
-      <div className="absolute left-[112px] top-[122px]">
+      <Image
+        src={AppalachiaImg}
+        alt="AppalachiaImg"
+        className="overflow-hidden object-cover object-center"
+      ></Image>
+      <div className="absolute left-[32px] md:left-[112px] top-[122px] bottom-[3px]">
         <p className="font-[DM_Sans] text-[12px] text-[#FFFFFF] font-bold mb-[24px] tracking-[2px]">
           LAST MONTH’S FEATURED STORY
         </p>

@@ -5,7 +5,7 @@ import ForeverImage from "../../../../public/Forever.png";
 import BullHornsImage from "../../../../public/BullHorns.png";
 const HomeEmbed = () => {
   return (
-    <div className="flex items-start gap-[30px] py-[120px] px-[165px]">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-[30px] py-[120px] px-[px] md:px-[165px] items-center">
       <HomeEmbedDivs
         image={DevicesImage}
         htext="100% Responsive"

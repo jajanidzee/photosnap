@@ -7,7 +7,7 @@ import { motion } from "motion/react";
 const HomeCreate = () => {
   return (
     <div className="flex ">
-      <div className="w-[610px] bg-[#000000] py-[173px] pr-[111px] gap-[106px] flex items-center ">
+      <div className="w-[610px] bg-[#000000] py-[173px]  gap-[106px] flex items-center pr-[54px] md:pr-[111px] ">
         <hr className="w-[6px] h-[304px] bg-linear-to-b from-[#5A77FF] to-[#BC7198] via-[#FFC593] " />
         <div>
           <h2 className="font-[DM_Sans] text-[40px] text-[#ffffff] font-bold uppercase leading-[48px]">
@@ -31,7 +31,11 @@ const HomeCreate = () => {
           </motion.div>
         </div>
       </div>
-      <Image src={BitmapImg} alt="BitmapImg" className=" "></Image>
+      <Image
+        src={BitmapImg}
+        alt="BitmapImg"
+        className=" overflow-hidden object-cover "
+      ></Image>
     </div>
   );
 };

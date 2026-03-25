@@ -28,7 +28,7 @@ const ContactFeatures = () => {
         </div>
         <Image src={CampCameraImage} alt="CampCameraImage"></Image>
       </div>
-      <div className="flex flex-wrap py-[160px] px-[165px] gap-[30px] gap-y-[104px] ">
+      <div className="grid grid-cols-2 md:grid-cols-3 py-[160px] px-[165px] gap-[30px] gap-y-[104px] ">
         <HomeEmbedDivs
           image={DevicesImage}
           htext="100% Responsive"

@@ -10,7 +10,7 @@ const HomeStories = () => {
       <Image
         src={BitmapComputerImg}
         alt="BitmapComputerImg"
-        className=""
+        className="overflow-hidden object-left md:object-cover"
       ></Image>
       <div className="w-[610px] bg-[#FFFFFF] py-[136px] px-[112px] gap-[106px] flex items-center ">
         <div>

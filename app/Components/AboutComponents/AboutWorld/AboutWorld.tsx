@@ -18,7 +18,7 @@ import SomeWarpetsImage from "../../../../public/SomWarpets.png";
 import DreamLandImage from "../../../../public/DreamLand.png";
 const AboutWorld = () => {
   return (
-    <div className="flex items-center flex-wrap ">
+    <div className="flex grid grid-cols-2 md:grid-cols-4  ">
       <HomeReadDivs
         image={bitmapMountain}
         date="April 16th 2020"

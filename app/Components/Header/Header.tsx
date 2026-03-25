@@ -7,7 +7,7 @@ import Link from "next/link";
 import { motion } from "motion/react";
 const Header = () => {
   return (
-    <div className="bg-[#FFFFFF] py-4 px-10  flex justify-around">
+    <div className="bg-[#FFFFFF]  py-2 md:py-4 px-5 md:px-10  flex justify-around">
       <motion.div
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}

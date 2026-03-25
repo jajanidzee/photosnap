@@ -6,7 +6,7 @@ import bitmapVoyageImg from "../../../../public/BitmapVoyage.png";
 import bitmapArchitecturalsImg from "../../../../public/BitmapArchitecturals.png";
 const HomeRead = () => {
   return (
-    <div className="flex items-center">
+    <div className="grid grid-cols-2 md:grid-cols-4">
       <HomeReadDivs
         image={bitmapMountain}
         date=""

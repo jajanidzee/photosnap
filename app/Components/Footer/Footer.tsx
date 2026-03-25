@@ -13,8 +13,8 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { motion } from "motion/react";
 const Footer = () => {
   return (
-    <div className="bg-[#000000] py-[64px] pr-[165px] pl-[171px] flex items-start justify-between">
-      <div className="flex items-center gap-[125px]">
+    <div className="bg-[#000000] py-[64px] pr-[39px] md:pr-[165px] pl-[39px] md:pl-[171px] flex items-start justify-between">
+      <div className="  items-center gap-[125px] flex-row md:flex">
         <div>
           <motion.div
             whileHover={{ scale: 1.1 }}
@@ -38,7 +38,7 @@ const Footer = () => {
             <HomeSiteDivs links={InstagramImage} />
           </div>
         </div>
-        <ul className="flex flex-col gap-[19px] font-[DM_sans] text-[12px] text-[#FFFFFF] font-bold">
+        <ul className=" flex flex-row md:flex-col gap-[19px] font-[DM_sans] text-[12px] text-[#FFFFFF] font-bold   ">
           <motion.li
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
