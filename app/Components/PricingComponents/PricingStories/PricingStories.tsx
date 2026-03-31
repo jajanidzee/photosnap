@@ -18,7 +18,11 @@ const PricingStories = () => {
             </p>
           </div>
         </div>
-        <Image src={CameraGirlImage} alt="CampCameraImage"></Image>
+        <Image
+          src={CameraGirlImage}
+          alt="CampCameraImage"
+          className="overflow-hidden object-cover"
+        ></Image>
       </div>
     </div>
   );

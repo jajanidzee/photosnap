@@ -26,9 +26,13 @@ const ContactFeatures = () => {
             </p>
           </div>
         </div>
-        <Image src={CampCameraImage} alt="CampCameraImage"></Image>
+        <Image
+          src={CampCameraImage}
+          alt="CampCameraImage"
+          className="overflow-hidden object-cover"
+        ></Image>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-3 py-[160px] px-[165px] gap-[30px] gap-y-[104px] ">
+      <div className="grid grid-cols-2 md:grid-cols-3 py-[160px]  gap-[30px] gap-y-[104px] px-[165px] ">
         <HomeEmbedDivs
           image={DevicesImage}
           htext="100% Responsive"

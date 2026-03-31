@@ -4,7 +4,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { motion } from "motion/react";
 const PricingInvite = () => {
   return (
-    <div className=" px-[165px] py-[68px] bg-[url('/Rock.png')] w-[1440px] h-[280px]">
+    <div className=" px-[165px] py-[68px] bg-[url('/Rock.png')] w-full w-[1440px] h-[280px]">
       <div className=" flex items-center justify-between">
         {" "}
         <h2 className="font-[DM_sans] text-[40px] text-[#ffffff] font-bold tracking-[5px] leading-[48px]">

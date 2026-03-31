@@ -4,7 +4,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { motion } from "motion/react";
 const ContactInvite = () => {
   return (
-    <div className=" px-[165px] py-[68px] bg-[url('/Rock.png')] w-[1440px] h-[280px]">
+    <div className="px-[0px] md:px-[165px] py-[0px] md:py-[68px] bg-[url('/Rock.png')] w-[1440px] h-[280px] overflow-hidden ">
       <div className=" flex items-center justify-between">
         {" "}
         <h2 className="font-[DM_sans] text-[40px] text-[#ffffff] font-bold tracking-[5px] leading-[48px]">
